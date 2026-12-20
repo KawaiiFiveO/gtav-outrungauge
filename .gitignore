@@ -1,0 +1,14 @@
+# Per-machine game paths (see GameDir.props.example)
+GameDir.props
+
+# Build output
+bin/
+obj/
+dist/
+
+# Gauge textures built by build_textures.py; packed into outrungauge.ytd
+textures/out/
+textures/*.png
+
+# Python bytecode
+__pycache__/
